@@ -1,0 +1,14 @@
+{
+  "name": "@carbonledger/edge-api",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "wrangler types && tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "6",
+    "wrangler": "latest"
+  }
+}
