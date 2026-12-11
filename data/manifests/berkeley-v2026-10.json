@@ -1,0 +1,131 @@
+{
+  "snapshot_id": "berkeley-v2026-10",
+  "source_name": "Berkeley Voluntary Registry Offsets Database",
+  "source_url": "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database",
+  "download_url": "https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx",
+  "source_version": "v2026-10",
+  "source_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_attribution": "Pamela Quartson, Barbara K Haya, Tyler Bernard, Aline Abayo, Xinyun Rong, Ivy S So, Micah Elias. (2026). Voluntary Registry Offsets Database v2026-10, Berkeley Carbon Trading Project, University of California, Berkeley.",
+  "downloaded_at": "2026-12-09T09:45:43.536651+00:00",
+  "data_as_of": "2026-10-31",
+  "sha256": "abf766875418ac9d855a225771fca1901d86a4181094d2593d5c00d1d66bb8cf",
+  "file_size": 16844311,
+  "row_counts": {
+    "projects": 12015
+  },
+  "registry_counts": {
+    "ACR": 1012,
+    "ART": 30,
+    "CAR": 1299,
+    "GOLD": 4241,
+    "ISO": 81,
+    "VCS": 5352
+  },
+  "scope_counts": {
+    "Chemical Processes": 616,
+    "Agriculture": 1346,
+    "Forestry & Land Use": 2735,
+    "Waste Management": 876,
+    "Industrial & Commercial": 513,
+    "Carbon Capture & Storage": 22,
+    "Transportation": 184,
+    "Renewable Energy": 2593,
+    "Household & Community": 3109,
+    "Engineered Removal": 21
+  },
+  "field_coverage": {
+    "project_id": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "name": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "registry": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "status": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "scope": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "type": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "reduction_removal": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "methodology": {
+      "present": 10148,
+      "total": 12015,
+      "fraction": 0.844611
+    },
+    "region": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "country": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "state": {
+      "present": 2371,
+      "total": 12015,
+      "fraction": 0.197337
+    },
+    "site_location": {
+      "present": 2344,
+      "total": 12015,
+      "fraction": 0.195089
+    },
+    "developer": {
+      "present": 12012,
+      "total": 12015,
+      "fraction": 0.99975
+    },
+    "issued": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "retired": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "remaining": {
+      "present": 12015,
+      "total": 12015,
+      "fraction": 1.0
+    },
+    "project_url": {
+      "present": 674,
+      "total": 12015,
+      "fraction": 0.056097
+    }
+  },
+  "schema_version": "1",
+  "transformation_version": "1",
+  "validation_errors": [],
+  "publication_status": "active",
+  "transaction_level_retirement_records": 0,
+  "serial_interval_records": 0,
+  "retirement_beneficiaries": 0
+}
