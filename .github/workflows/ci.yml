@@ -42,7 +42,7 @@ jobs:
         run: uv sync --locked --project services/analytics
 
       - name: Run analytics tests
-        run: uv run --project services/analytics --directory services/analytics pytest -q
+        run: uv run --project services/analytics pytest -q
 
       - name: Lint frontend
         run: pnpm lint

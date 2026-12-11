@@ -25,7 +25,7 @@ dev-api:
 	uv run --project services/analytics --directory services/analytics uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 test:
-	uv run --project services/analytics --directory services/analytics pytest -q
+	uv run --project services/analytics pytest -q
 
 build:
 	pnpm build
