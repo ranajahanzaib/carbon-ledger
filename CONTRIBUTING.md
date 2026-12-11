@@ -1,46 +1,33 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions that improve data quality, source transparency, usability, accessibility, and reliability are welcome. For substantial changes, open an issue to discuss the scope before submitting a pull request.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Requirements: Python 3.12 or later, [uv](https://docs.astral.sh/uv/), Node.js 22 or later, and [pnpm](https://pnpm.io/).
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+git clone https://github.com/ranajahanzaib/carbon-ledger.git
+cd carbon-ledger
+make install
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+Start the analytics API with `make dev-api` and the web application in another terminal with `pnpm dev`. The checked-in project snapshot supports local development without external credentials.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Before opening a pull request
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+Run the checks relevant to your change:
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+```bash
+make test
+make lint
+make build
+```
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+Include tests for behavior changes and update documentation when commands, API contracts, source coverage, or product limitations change. Keep changes focused and describe user-visible behavior and verification in the pull request.
 
-6. **Push Changes**: Push your changes to your fork:
+## Data and evidence contributions
 
-   ```bash
-   git push origin feature-name
-   ```
+Do not add registry records, ratings, audit findings, coordinates, or source claims without a documented source and permission to reuse them. Preserve original values, source identifiers, retrieval details, license terms, and provenance. Keep provider rating scales separate. Synthetic fixtures must be labeled and isolated from source data. Never infer retirement serials or beneficiaries from project aggregates or project participants.
 
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Use the issue templates to report reproducible defects or propose features. Do not include certificate contents, beneficiary details, credentials, or other private data in public issues.

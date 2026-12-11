@@ -1,10 +1,17 @@
-Fixes #<issue_number_goes_here>
+Closes #
 
-> It's a good idea to open an issue first for discussion.
+For substantial changes, discuss the scope in an issue before opening a pull request.
 
-**Description**
-A brief summary of what this PR does and why.
+## Description
+
+Summarize the user-visible change and why it is needed.
+
+## Verification
 
 - [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Lint and build pass, where applicable
+- [ ] Documentation updated, where applicable
+
+## Compatibility or data impact
+
+Describe API changes, source/licensing impact, or migration requirements. Write “None” when not applicable.

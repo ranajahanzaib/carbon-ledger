@@ -6,21 +6,22 @@ labels: bug
 assignees: ''
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**Describe the problem**
+What happened? Include the page, command, or endpoint involved.
 
 **To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+Steps to reproduce:
+1. Run or open …
+2. Enter or select …
+3. Observe …
 
 **Expected behavior**
-A clear and concise description of what you expected to happen.
+What did you expect to happen?
 
 **Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+- OS and version:
+- CarbonLedger revision or release:
+- Browser/runtime version, if relevant:
 
 **Additional context**
-Add any other context or screenshots here.
+Add relevant context. Do not include credentials, private certificates, beneficiary details, or other sensitive data.
